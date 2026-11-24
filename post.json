@@ -1,147 +1,148 @@
 {
   "version": 2,
-  "visualReview": { "renderId": "4cc666ed7562", "carousel": "통과", "reel": "통과", "notes": "후킹·썸네일·사진·타임라인·장면 확인, 글자 깨짐·겹침 없고 안전·말투 문제 없음" },
-  "topic": "뻑뻑한 서랍 양초로 살리기",
-  "category": "생활 수리",
-  "format": "story",
-  "emotion": "장난·웃음",
-  "situation": "자취방 서랍이 뻑뻑해 매번 힘주어 당기다 엄마에게 카톡한 저녁",
-  "summary": "뻑뻑한 서랍은 억지로 당기지 말고 레일 먼지를 턴 뒤 불 안 붙인 양초를 문지르기",
+  "visualReview": { "renderId": "062ffd8138bb", "carousel": "통과", "reel": "통과", "notes": "후킹·커버·사진·타임라인 확인, 글자 잘림 없고 사진은 상황과 일치, 안전 주의(장갑) 포함" },
+  "topic": "찌든 전자레인지 김으로 닦기",
+  "category": "청소",
+  "format": "practical",
+  "emotion": "고마움",
+  "situation": "전자레인지 국물 얼룩을 문지르다 지쳐 엄마에게 카톡한 저녁",
+  "summary": "찌든 전자레인지는 문지르지 말고 물 한 컵 3분 돌려 김 서렸을 때 행주로 쓱 닦기",
   "insight": {
-    "myth": "서랍은 힘주어 당기거나 기름을 바른다",
-    "tip": "불 안 붙인 양초를 레일에 문지른다",
-    "why": "양초 왁스가 마찰을 줄여 매끄럽게 한다"
+    "myth": "세제 뿌려 박박 문지르면 지워진다",
+    "tip": "물 한 컵 3분 돌려 김 서렸을 때 닦기",
+    "why": "김이 눌어붙은 때를 불려 줘서 쓱 닦여"
   },
   "share": {
-    "to": "애인",
-    "line": "서랍 쾅 닫는 애인한테 양초 하나면 돼"
+    "to": "친구",
+    "line": "전자레인지 안 닦는 친구한테 이건 꼭"
   },
   "cover": {
     "style": "bubble",
-    "kicker": "엄마 수리",
-    "title": "엄마 서랍이\n자꾸 뻑뻑해ㅠ",
-    "emphasis": "서랍",
-    "sub": "엄마의 첫마디: 당기지 마."
+    "kicker": "청소 꿀팁",
+    "title": "엄마 전자레인지\n안 닦여ㅠ",
+    "emphasis": "전자레인지",
+    "sub": "엄마의 첫마디: 문지르지 마"
   },
   "cards": [
     {
       "label": "그날",
-      "title": "서랍이 안 열려",
-      "desc": "열 때마다 걸려서\n두 손으로 당기는 저녁",
-      "example": "“엄마 서랍이 뻑뻑해ㅠ”",
+      "title": "눌어붙은 국물",
+      "desc": "전자레인지 안쪽이\n얼룩덜룩 눌어붙었어요.",
+      "example": "“엄마 전자레인지 안 닦여ㅠ”",
       "bridge": "엄마의 첫마디는"
     },
     {
-      "label": "엄마의 첫마디",
-      "title": "억지로 당기지 마",
-      "desc": "힘주어 당기면\n레일이 더 상해요.",
-      "example": "“억지로 당기지 마.”",
-      "bridge": "먼저 안쪽부터"
+      "label": "엄마 한마디",
+      "title": "문지르지 마",
+      "desc": "세제로 박박 문지르면\n오히려 힘만 들어요.",
+      "example": "세제 잔여물도 남아요",
+      "bridge": "대신 물을 써요"
     },
     {
       "label": "1단계",
-      "title": "레일 먼지 털기",
-      "desc": "서랍을 빼서\n레일의 먼지를 털어요.",
-      "example": "마른 천으로 쓱 닦기",
-      "bridge": "깨끗해졌으면"
+      "title": "물 한 컵 돌리기",
+      "desc": "내열 그릇에 물 한 컵\n담아 3분 돌려요.",
+      "example": "끓어 넘칠 수 있으니 3분만",
+      "bridge": "다 돌았으면"
     },
     {
       "label": "2단계",
-      "title": "양초 문지르기",
-      "desc": "불 안 붙인 양초를\n레일에 쓱쓱 문질러요.",
-      "example": "향초든 일반 초든 OK",
-      "bridge": "그다음엔"
+      "title": "바로 열지 않기",
+      "desc": "문 닫은 채로\n5분 그대로 둬요.",
+      "example": "김이 때를 불려 줘요",
+      "bridge": "그다음"
     },
     {
       "label": "3단계",
-      "title": "여닫아 펴기",
-      "desc": "서랍을 끼워 넣고\n몇 번 여닫아 펴요.",
-      "example": "왁스가 고르게 퍼져요",
-      "bridge": "기름은 안 되냐고요?"
+      "title": "행주로 쓱",
+      "desc": "김 서렸을 때\n젖은 행주로 쓱 닦아요.",
+      "example": "그릇은 장갑 끼고 꺼내기",
+      "bridge": "안 지워지는 곳은"
     },
     {
       "label": "주의",
-      "title": "기름은 피하기",
-      "desc": "식용유는 먼지가 붙어\n더 끈적해질 수 있어요.",
-      "example": "레일이 부러졌다면 교체",
+      "title": "남은 때는 한 번 더",
+      "desc": "남은 자국은 한 번 더\n돌리고 닦으면 돼요.",
+      "example": "세제는 섞지 않기",
       "bridge": "마지막으로"
     },
     {
       "label": "마무리",
-      "title": "스르륵 열려요",
-      "desc": "양초 하나로\n서랍이 부드러워졌어요.",
-      "example": "“이제 한 손으로 열리지?”"
+      "title": "자주 닦기",
+      "desc": "묻으면 그날 바로\n닦는 게 제일 쉬워요.",
+      "example": "“이제 깨끗하지?”"
     }
   ],
   "outro": {
     "title": "역시 엄마",
     "sub": "엄마한테 물어볼\n다음 꿀팁은?"
   },
-  "caption": "서랍 쾅 닫는 애인 있으면 보내 주세요 🕯️\n\n“엄마 서랍이 뻑뻑해ㅠ”\n“억지로 당기지 마.”\n“양초 있니?”\n“응 있어”\n\n①레일 먼지 털기 ②불 안 붙인 양초 문지르기 ③여닫아 펴기\n식용유는 더 끈적해질 수 있어요.\n\n엄마한테 물어본 꿀팁 @tip.snack\n\n#서랍 #자취꿀팁 #생활꿀팁 #살림꿀팁",
+  "caption": "전자레인지 안 닦는 친구 있으면 보내 주세요 🍲\n\n“엄마 전자레인지 안 닦여ㅠ”\n“세제 뿌려 문지르니?”\n“응 안 지워져ㅠ”\n“문지르지 마.”\n\n①물 한 컵 3분 돌리기 ②5분 뒤 열기 ③김 서렸을 때 행주로 쓱.\n그릇은 뜨거우니 장갑 끼고, 세제는 섞지 않기.\n\n엄마한테 물어본 꿀팁 @tip.snack\n\n#전자레인지청소 #자취꿀팁 #살림꿀팁",
   "reel": {
     "mode": "focus",
     "chatName": "엄마",
-    "caption": "서랍이 뻑뻑하다니까 엄마가 양초를 꺼내래요\n\n양초 하나면 서랍이 스르륵.\n\n엄마한테 물어본 꿀팁 @tip.snack\n#서랍 #자취꿀팁 #살림꿀팁",
+    "caption": "문지르지 말고 물 한 컵이면 된대요.\n\n엄마한테 물어본 꿀팁 @tip.snack\n#전자레인지청소 #자취꿀팁 #살림꿀팁",
     "cover": {
-      "title": "뻑뻑한 서랍\n엄마는 이렇게",
-      "emphasis": "서랍",
+      "title": "찌든 전자레인지\n엄마는 이렇게",
+      "emphasis": "전자레인지",
       "chat": [
-        { "who": "me", "text": "엄마 서랍이 뻑뻑해ㅠ" },
+        { "who": "me", "text": "엄마 전자레인지 안 닦여ㅠ" },
         { "who": "you", "dots": true }
       ]
     },
     "hook": {
-      "title": "서랍 뻑뻑하면\n양초를 문질러",
-      "emphasis": "양초",
-      "photo": "drawer"
+      "title": "문지르지 말고\n물 한 컵 3분",
+      "emphasis": "물 한 컵",
+      "photo": "mw"
     },
     "photos": {
-      "drawer": { "prompt": "a wooden drawer pulled halfway open with a dusty metal slide rail visible, close-up, home interior" }
+      "mw": { "prompt": "the inside of a microwave oven with dried splattered food stains stuck on the walls and ceiling, bright kitchen light, close-up" }
     },
     "scenes": [
       {
         "card": 1,
-        "label": "자취방 저녁",
+        "label": "자취방 주말 저녁",
         "items": [
-          { "who": "me", "text": "엄마 서랍이 뻑뻑해ㅠ" },
-          { "who": "you", "text": "억지로 당기지 마." }
+          { "who": "me", "text": "엄마 전자레인지 안 닦여ㅠ" },
+          { "who": "you", "text": "세제 뿌려 문지르니?" }
         ],
         "dur": 4.9
       },
       {
         "items": [
-          { "who": "me", "text": "사진", "image": "drawer" },
-          { "who": "me", "text": "여기 걸려ㅠ" }
+          { "who": "me", "text": "사진", "image": "mw" },
+          { "who": "me", "text": "응 안 지워져ㅠ" }
         ],
         "dur": 3.7
       },
       {
         "items": [
-          { "who": "you", "text": "양초 있니?", "typing": true },
-          { "who": "me", "text": "응 있어" }
+          { "who": "you", "text": "문지르지 마.", "typing": true },
+          { "who": "you", "text": "물 한 컵 3분 돌려." }
         ],
-        "dur": 4.6
+        "dur": 5.0
       },
       {
         "items": [
-          { "who": "you", "text": "레일에 양초 문질러." }
+          { "who": "you", "text": "5분 뒤에 열어서 쓱." },
+          { "who": "you", "text": "그릇 뜨거우니 장갑." }
         ],
-        "dur": 3.4
+        "dur": 4.7
       },
       {
         "summary": true,
-        "label": "엄마표 서랍 살리기",
+        "label": "엄마표 전자레인지 청소",
         "items": [
-          { "text": "레일 먼지 털기" },
-          { "text": "양초 쓱쓱 문지르기" },
-          { "text": "여닫아 펴기" }
+          { "text": "물 한 컵 3분 돌리기" },
+          { "text": "5분 뒤 열고 행주로 쓱" },
+          { "text": "그릇은 장갑 끼고 꺼내기" }
         ],
-        "dur": 6.6
+        "dur": 7.0
       },
       {
         "items": [
-          { "text": "서랍 쾅 닫는 애인한테" },
-          { "text": "양초 하나면 돼", "big": true }
+          { "text": "전자레인지 안 닦는 친구한테" },
+          { "text": "이건 꼭", "big": true }
         ],
         "dur": 4.4
       }
