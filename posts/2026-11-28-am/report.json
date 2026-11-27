@@ -1,0 +1,145 @@
+{
+  "ok": true,
+  "renderId": "3c49febf27e0",
+  "inputHash": "fd6f560a4d310d14c698bcb72c8c2134c31d79ba1ab5884760d2d3e7f94e2a62",
+  "version": 2,
+  "legacy": false,
+  "checkedAt": "2026-11-27T22:08:00.951Z",
+  "outputs": {
+    "01.png": "bbb281c042e7502c9af10350d6a9814345eec02ea70e8415ca52ba17f90f100a",
+    "02.png": "0dc4fa5c9a72f390c254ccf94b49dac8e59e504265602b126091bed65e768e51",
+    "03.png": "8f1fb2e2b838520ecb85e5effc72f081b011a1eca89c5a23805689773059e551",
+    "04.png": "5cd9c204be343a08e5c750bc6001bba876fa1ce81b913776e5897427c6aa6b32",
+    "05.png": "3a2ca2ceb43c27e307109754654aa2327431ab508c02f7e3f3fa1c5a107543d2",
+    "06.png": "f09155e505099f504d958e7d7e4937bfe9673cc6c564474bc3fac21f2cbd6877",
+    "07.png": "2eb64d72d158e3f7fbf8115a78daad7ab6105b832fe93b06f338df8232ae41c3",
+    "08.png": "998fedcafaaf36574f9591229ef45a09de6f74179c4e1027466ae5d4a1204bfa",
+    "09.png": "2cfbb2cb2ab568e97255c7d4a88dec382e4838978b28c8ba62671612b169f7e2",
+    "caption.txt": "89f005135586eb042b6451ec4ab2b9d5458d63d25bf9bbdda1406f5000c038af",
+    "reel-caption.txt": "61e2a9d4e7f09d783761ffab2b4a75a4445fd4797582b5ec319e9528c6895a36",
+    "reel.mp4": "bcf7ee2aa38c298d4ba3d96b2d4d43470364a82aba525ecd2b89f277de52162f",
+    "reel-cover.png": "0009cdbdc48ce932dcb0a9cf7b7bea4f3d0e9af113ca099862d0a866ea771c25"
+  },
+  "checks": [
+    {
+      "id": "post.json 필수 필드·형식",
+      "kind": "기계",
+      "status": "통과",
+      "detail": "version 2 (경고: reel.photos 없음: 상황·과정 사진을 1장 이상 넣는 것이 기본 (ROUTINE.md 사진 절))"
+    },
+    {
+      "id": "렌더 입력 = 현재 post.json",
+      "kind": "기계",
+      "status": "통과",
+      "detail": "renderId 3c49febf27e0"
+    },
+    {
+      "id": "장면 시간 유효성",
+      "kind": "기계",
+      "status": "통과",
+      "detail": "장면 5개 / 상태 12개 / 합계 27.3초"
+    },
+    {
+      "id": "텍스트 넘침·잘림(레이아웃 실측)",
+      "kind": "기계",
+      "status": "통과",
+      "detail": "캐러셀 9장 + 릴스 장면 7개 검사"
+    },
+    {
+      "id": "출력 파일 존재·최신·입력 일치",
+      "kind": "기계",
+      "status": "통과",
+      "detail": "25개 파일"
+    },
+    {
+      "id": "최종 MP4 디코딩",
+      "kind": "기계",
+      "status": "통과",
+      "detail": "전체 프레임 오류 없이 디코딩"
+    },
+    {
+      "id": "영상 길이 = 장면 시간표",
+      "kind": "기계",
+      "status": "통과",
+      "detail": "MP4 27.3초 / 시간표 27.3초"
+    },
+    {
+      "id": "영상 규격 (H.264, 1080x1920, 30fps)",
+      "kind": "기계",
+      "status": "통과",
+      "detail": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920 [SAR 1:1 DAR 9:16], 189 kb/s, 30 fps, 30 tbr, 15"
+    },
+    {
+      "id": "오디오",
+      "kind": "기계",
+      "status": "통과",
+      "detail": "소리 있음 (max -9.2 dB)"
+    },
+    {
+      "id": "MP4 장면 구성 = 입력 장면 (누락·빈 장면 없음)",
+      "kind": "기계",
+      "status": "통과",
+      "detail": "장면 5개 모두 일치"
+    },
+    {
+      "id": "움직임(문장 등장 애니메이션)",
+      "kind": "기계",
+      "status": "통과",
+      "detail": "reel/s1-2.png 등장 3.90초 전후 프레임 차이 전→중 0.43, 중→후 0.43, 전→후 0.86 (중간 프레임이 양쪽과 달라야 함)"
+    },
+    {
+      "id": "첫 프레임 (시작 상태)",
+      "kind": "기계",
+      "status": "통과",
+      "detail": "0초 프레임이 reel/s0-hook.png 와 일치(차이 0.92), 빈 화면 아님(std 36.8). out/check/first-frame.png, first-0.6s.png"
+    },
+    {
+      "id": "전개 속도 (정지 구간)",
+      "kind": "기계",
+      "status": "통과",
+      "detail": "화면이 그대로인 최장 구간 3.00초(19.25초부터, 상한 5초), 화면 변화 11회(10초당 4.0회). 재미 자체는 육안 판단"
+    },
+    {
+      "id": "타임라인 이미지 생성",
+      "kind": "기계",
+      "status": "통과",
+      "detail": "out/check/timeline.png (2초 간격)"
+    },
+    {
+      "id": "검수용 이미지 생성 (MP4 프레임)",
+      "kind": "기계",
+      "status": "통과",
+      "detail": "out/check/reel-sheet.png"
+    },
+    {
+      "id": "표지 검수 이미지 생성",
+      "kind": "기계",
+      "status": "통과",
+      "detail": "out/check/covers.png (캐러셀 표지 | 릴스 커버 | 첫 프레임)"
+    },
+    {
+      "id": "기존 게시물과 중복·이력 규칙",
+      "kind": "기계",
+      "status": "통과",
+      "detail": "64건과 비교, 가장 비슷한 2026-10-15-pm 0.24, 2026-10-27-am 0.13, 2026-11-15-pm 0.10 (글자 기준 유사도: 의미가 같은지는 육안 판단)"
+    },
+    {
+      "id": "표지·첫 장면 육안 검수 (covers.png)",
+      "kind": "육안",
+      "status": "미검증",
+      "detail": "제목이 먼저 보이는지, 강조어·대비·줄바꿈, 제목이 본문 내용과 맞는지. 흥미·공감은 기계로 판정하지 않음"
+    },
+    {
+      "id": "캐러셀 육안 검수 (01·05·09.png)",
+      "kind": "육안",
+      "status": "미검증",
+      "detail": "예약 실행이 Read 로 직접 보고 post.json 의 visualReview 에 기록"
+    },
+    {
+      "id": "릴스 육안 검수 (timeline.png, reel-sheet.png, scene-*.png)",
+      "kind": "육안",
+      "status": "미검증",
+      "detail": "같음. 오디오는 무음이라 음성 검수 대상 없음"
+    }
+  ]
+}
