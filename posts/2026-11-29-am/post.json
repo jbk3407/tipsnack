@@ -1,0 +1,150 @@
+{
+  "version": 2,
+  "visualReview": {
+    "renderId": "3e1cda9d6b18",
+    "carousel": "통과",
+    "reel": "통과",
+    "notes": "s0-hook·covers·photo-box·timeline·reel-sheet·report 확인: 사람·글자 없는 무른 귤 상자 사진, 글자 깨짐·잘림 없음, 대화·요약 일치"
+  },
+  "topic": "귤 안 무르게 보관하기",
+  "category": "식재료",
+  "format": "story",
+  "emotion": "고마움",
+  "situation": "귤 한 박스를 사 놨더니 며칠 만에 아래쪽이 물러 엄마에게 카톡한 저녁",
+  "summary": "귤은 박스째 두지 말고 꺼내 꼭지를 아래로, 서로 안 닿게 두고 무른 건 바로 빼기",
+  "insight": {
+    "myth": "귤은 박스째 그대로 두면 된다",
+    "tip": "박스에서 꺼내 꼭지를 아래로 세워 두기",
+    "why": "꼭지 쪽이 단단해 덜 눌리고, 무른 건 옆으로 번져"
+  },
+  "share": {
+    "to": "같이 사는 사람",
+    "line": "귤 한 박스 사 온 사람 이건 보여 주기"
+  },
+  "cover": {
+    "style": "bubble",
+    "kicker": "식재료 꿀팁",
+    "title": "엄마 귤이\n자꾸 물러ㅠ",
+    "emphasis": "귤",
+    "sub": "엄마의 첫마디: 박스째 뒀니?"
+  },
+  "cards": [
+    {
+      "label": "그날",
+      "title": "귤 한 박스의 비극",
+      "desc": "사 온 지 며칠 만에\n아래쪽 귤이 물렀어요",
+      "example": "“엄마 귤이 자꾸 물러ㅠ”",
+      "bridge": "엄마의 첫마디는"
+    },
+    {
+      "label": "엄마의 첫마디",
+      "title": "박스째 뒀니?",
+      "desc": "박스 속 귤은 무게에\n눌리고 습기가 차요",
+      "example": "아래쪽부터 무르기 쉬워요",
+      "bridge": "그래서 먼저"
+    },
+    {
+      "label": "1단계",
+      "title": "박스에서 꺼내기",
+      "desc": "넓은 쟁반이나 바구니에\n한 층으로 펼쳐요",
+      "example": "겹겹이 쌓지 않기",
+      "bridge": "놓을 때는"
+    },
+    {
+      "label": "2단계",
+      "title": "꼭지를 아래로",
+      "desc": "단단한 꼭지 쪽이\n바닥에 닿게 세워요",
+      "example": "눌려도 덜 물러요",
+      "bridge": "그리고 간격"
+    },
+    {
+      "label": "3단계",
+      "title": "서로 안 닿게",
+      "desc": "귤끼리 살짝 떨어뜨려\n바람이 통하게 해요",
+      "example": "서늘하고 그늘진 곳에",
+      "bridge": "무른 게 보이면"
+    },
+    {
+      "label": "주의",
+      "title": "무른 건 바로 빼기",
+      "desc": "하나가 무르면\n옆 귤로 번지기 쉬워요",
+      "example": "곰팡이 핀 건 버리기\n먹을 만큼만 꺼내 먹기",
+      "bridge": "마지막으로"
+    },
+    {
+      "label": "마무리",
+      "title": "며칠에 한 번 확인",
+      "desc": "자주 들여다보면\n끝까지 맛있게 먹어요",
+      "example": "“이제 안 무르지?”"
+    }
+  ],
+  "outro": {
+    "title": "역시 엄마",
+    "sub": "엄마한테 물어볼\n다음 꿀팁은?"
+  },
+  "caption": "귤 한 박스 사 들고 오는 사람이랑 같이 산다면 보내 주세요 🍊\n\n“엄마 귤이 자꾸 물러ㅠ”\n“박스째 뒀니?”\n“응 박스째ㅠ”\n“꺼내서 꼭지 아래로 놔.”\n\n① 박스에서 꺼내 한 층으로 펼치기\n② 꼭지를 아래로 세우기\n③ 서로 안 닿게, 서늘한 그늘에\n\n무른 건 바로 빼고, 곰팡이 핀 건 버리세요.\n\n엄마한테 물어본 꿀팁 @tip.snack\n\n#귤보관 #귤 #살림꿀팁 #엄마꿀팁",
+  "reel": {
+    "mode": "focus",
+    "chatName": "엄마",
+    "caption": "귤 박스째 뒀다가 엄마한테 한소리 들었어요 🍊\n\n꺼내서 꼭지 아래로, 서로 안 닿게. 무른 건 바로 빼기.\n\n엄마한테 물어본 꿀팁 @tip.snack\n#귤보관 #살림꿀팁",
+    "cover": {
+      "title": "안 무르는\n엄마 귤 보관",
+      "emphasis": "귤 보관",
+      "chat": [
+        { "who": "me", "text": "엄마 귤이 자꾸 물러ㅠ" },
+        { "who": "you", "dots": true }
+      ]
+    },
+    "hook": {
+      "title": "귤 박스째\n두지 마세요",
+      "emphasis": "박스째",
+      "photo": "box"
+    },
+    "photos": {
+      "box": {
+        "prompt": "close-up top-down view inside an open cardboard box tightly packed with mandarin oranges, a few oranges look soft, dented and bruised, only the box and oranges fill the frame"
+      }
+    },
+    "scenes": [
+      {
+        "card": 1,
+        "label": "귤 한 박스 산 지 5일째",
+        "items": [
+          { "who": "me", "text": "엄마 귤이 자꾸 물러ㅠ" },
+          { "who": "you", "text": "박스째 뒀니?" }
+        ],
+        "dur": 4.8
+      },
+      {
+        "items": [
+          { "who": "me", "text": "사진", "image": "box" },
+          { "who": "me", "text": "응 박스째ㅠ" }
+        ],
+        "dur": 3.8
+      },
+      {
+        "items": [
+          { "who": "you", "text": "꺼내서 꼭지 아래로 놔.", "typing": true },
+          { "who": "you", "text": "안 닿게. 무른 건 빼고." }
+        ],
+        "dur": 7.0
+      },
+      {
+        "summary": true,
+        "label": "엄마표 귤 보관",
+        "items": [
+          { "text": "꺼내서 꼭지 아래로" },
+          { "text": "안 닿게, 무른 건 바로 빼기" }
+        ],
+        "dur": 5.6
+      },
+      {
+        "items": [
+          { "text": "귤 한 박스 사 온 사람" },
+          { "text": "이건 보여 주기", "big": true }
+        ],
+        "dur": 5.0
+      }
+    ]
+  }
+}
