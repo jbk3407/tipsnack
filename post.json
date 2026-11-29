@@ -1,151 +1,150 @@
 {
   "version": 2,
-  "topic": "이불 피 얼룩 찬물로 빼기",
-  "category": "세탁·얼룩",
-  "format": "practical",
-  "emotion": "안심·위로",
-  "situation": "건조한 겨울밤 코피가 나 흰 이불에 피가 묻어 엄마에게 카톡한 밤",
-  "summary": "피 얼룩은 뜨거운 물 말고 찬물에 바로 담가 주물러 빼고, 남으면 주방세제 조금",
+  "topic": "뽁뽁이 테이프 없이 붙이기",
+  "category": "계절 살림",
+  "format": "story",
+  "emotion": "편안함",
+  "situation": "첫 한파에 자취방 창문 외풍이 심해 엄마에게 카톡한 밤",
+  "summary": "뽁뽁이는 테이프 말고 유리에 분무기로 물을 뿌린 뒤 바로 대고 손으로 쓸어 붙이기",
   "insight": {
-    "myth": "얼룩은 뜨거운 물로 빨아야 잘 빠진다",
-    "tip": "피 얼룩은 무조건 찬물에 바로 주물러 뺀다",
-    "why": "피는 뜨거우면 익어서 섬유에 굳어 버린다"
+    "myth": "뽁뽁이는 테이프로 붙여야 한다",
+    "tip": "유리에 물만 뿌리고 대면 테이프 없이 붙는다",
+    "why": "물이 유리와 비닐 사이를 착 붙여 줘서"
   },
   "share": {
-    "to": "친구",
-    "line": "겨울마다 코피 나는 친구 이건 꼭 알려 줘요"
+    "to": "애인",
+    "line": "외풍 심한 방 사는 애인한테 이건 꼭"
   },
   "cover": {
-    "style": "bold",
-    "kicker": "세탁 꿀팁",
-    "title": "엄마 이불에\n피 묻었어ㅠ",
-    "emphasis": "피",
-    "sub": "엄마의 첫마디: 뜨거운 물 썼니?"
+    "style": "dark",
+    "kicker": "겨울 꿀팁",
+    "title": "엄마 방에\n외풍이 심해ㅠ",
+    "emphasis": "외풍",
+    "sub": "엄마의 첫마디: 뽁뽁이 붙였니?"
   },
   "cards": [
     {
       "label": "그날",
-      "title": "이불에 피가",
-      "desc": "건조한 겨울밤,\n코피가 이불에 묻은 날",
-      "example": "“엄마 이불에 피 묻었어ㅠ”",
+      "title": "창문에서 찬 바람",
+      "desc": "첫 한파가 온 밤,\n창가에 앉으면 서늘해",
+      "example": "“엄마 방에 외풍 심해ㅠ”",
       "bridge": "엄마의 첫마디는"
     },
     {
-      "label": "절대 금지",
-      "title": "뜨거운 물 금지",
-      "desc": "피는 열을 받으면\n익어서 섬유에 굳어요.",
-      "example": "드라이기·다리미도 금지",
-      "bridge": "그럼 어떻게?"
+      "label": "엄마의 첫마디",
+      "title": "뽁뽁이 붙였니?",
+      "desc": "단열 뽁뽁이를\n창 유리에 붙여요.",
+      "example": "테이프로 붙이면\n금방 들뜨고 떨어져요",
+      "bridge": "테이프 대신"
     },
     {
       "label": "1단계",
-      "title": "바로 찬물에",
-      "desc": "얼룩 부분만 찬물에\n바로 담가요.",
-      "example": "마르기 전일수록 잘 빠져요",
-      "bridge": "담갔으면"
+      "title": "유리 먼저 닦기",
+      "desc": "먼지를 닦아 내고\n유리 크기에 맞게 잘라요.",
+      "example": "가장자리 1cm쯤\n작게 자르면 깔끔",
+      "bridge": "그다음 바로"
     },
     {
       "label": "2단계",
-      "title": "손으로 주물러",
-      "desc": "얼룩 부분끼리\n비비듯 주물러요.",
-      "example": "물은 몇 번 갈아 주기",
-      "bridge": "그래도 남으면"
+      "title": "분무기로 물 뿌리기",
+      "desc": "유리 전체에 물을\n촉촉하게 뿌려요.",
+      "example": "물이 비닐을\n유리에 착 붙여 줘요",
+      "bridge": "마르기 전에"
     },
     {
       "label": "3단계",
-      "title": "주방세제 조금",
-      "desc": "주방세제 한 방울\n묻혀 다시 주물러요.",
-      "example": "찬물로 헹구기",
+      "title": "대고 손으로 쓸기",
+      "desc": "바로 대고 가운데서\n바깥으로 쓸어 줘요.",
+      "example": "기포는 손바닥으로\n밀어내면 돼요",
       "bridge": "이건 꼭 확인해요"
     },
     {
       "label": "주의",
-      "title": "건조기는 나중에",
-      "desc": "얼룩이 남은 채 말리면\n그대로 자리 잡아요.",
-      "example": "다른 세제랑 섞지 않기\n울·실크는 세탁 표시 확인",
+      "title": "무리하지 않기",
+      "desc": "높은 창은 손 닿는 데까지,\n흔들리는 의자는 금지.",
+      "example": "창틀에 고인 물기는\n마른 걸레로 닦기",
       "bridge": "마지막으로"
     },
     {
       "label": "마무리",
-      "title": "다음엔 바로 찬물",
-      "desc": "묻은 걸 봤다면\n그 자리에서 찬물.",
-      "example": "“다음엔 바로 찬물.”"
+      "title": "떨어지면 물만 다시",
+      "desc": "들뜨면 떼어서\n물 뿌리고 다시 대요.",
+      "example": "“테이프 자국도 안 남아”"
     }
   ],
   "outro": {
     "title": "역시 엄마",
     "sub": "엄마한테 물어볼\n다음 꿀팁은?"
   },
-  "caption": "겨울마다 코피 나는 친구 있으면 보내 주세요 🩹\n\n“엄마 이불에 피 묻었어ㅠ”\n“뜨거운 물 썼니?”\n“아니 아직ㅠ”\n\n① 뜨거운 물 말고 바로 찬물에 담그기\n② 얼룩 부분끼리 비비듯 주무르기\n③ 남으면 주방세제 한 방울 묻혀 다시 주물러 찬물로 헹구기\n\n얼룩이 남은 채 건조기·드라이기는 금지.\n다른 세제랑 섞지 말고, 울·실크는 세탁 표시 먼저 확인.\n\n엄마한테 물어본 꿀팁 @tip.snack\n\n#얼룩제거 #세탁꿀팁 #살림꿀팁 #엄마꿀팁",
+  "caption": "외풍 심한 방 사는 애인 있으면 보내 주세요 🪟\n\n“엄마 방에 외풍 심해ㅠ”\n“뽁뽁이 붙였니?”\n“테이프 다 떨어져ㅠ”\n“분무기로 유리에 물 뿌려.”\n\n① 유리 먼지 닦고 크기에 맞게 자르기\n② 분무기로 유리에 물 촉촉하게\n③ 바로 대고 가운데서 바깥으로 쓸기\n④ 들뜨면 떼서 물 뿌리고 다시\n\n높은 창은 손 닿는 데까지만, 흔들리는 의자는 쓰지 않기.\n창틀에 고인 물기는 마른 걸레로 닦아 주세요.\n\n엄마한테 물어본 꿀팁 @tip.snack\n\n#뽁뽁이 #단열 #겨울살림 #자취꿀팁",
   "reel": {
     "mode": "focus",
     "chatName": "엄마",
-    "caption": "이불에 피 묻어서 망한 줄 알았는데, 엄마 첫마디가 \"뜨거운 물 썼니?\"였어요.\n\n피 얼룩은 찬물이 먼저예요.\n\n엄마한테 물어본 꿀팁 @tip.snack\n#얼룩제거 #세탁꿀팁 #살림꿀팁",
+    "caption": "테이프로 붙인 뽁뽁이가 다 떨어졌는데, 엄마는 물만 뿌리래요.\n\n테이프 자국 없이 붙는 엄마 방법.\n\n엄마한테 물어본 꿀팁 @tip.snack\n#뽁뽁이 #겨울살림",
     "cover": {
-      "title": "이불 피 얼룩\n엄마는 이렇게 빼",
-      "emphasis": "피 얼룩",
+      "title": "테이프 없이 붙이는\n엄마 뽁뽁이",
+      "emphasis": "뽁뽁이",
       "chat": [
-        { "who": "me", "text": "엄마 이불에 피 묻었어ㅠ" },
+        { "who": "me", "text": "엄마 방에 외풍 심해ㅠ" },
         { "who": "you", "dots": true }
       ]
     },
     "hook": {
-      "title": "피 얼룩에\n뜨거운 물 금지",
-      "emphasis": "뜨거운 물",
-      "photo": "stain"
+      "title": "뽁뽁이\n물만 뿌려 붙여",
+      "emphasis": "물만",
+      "photo": "window"
     },
     "photos": {
-      "stain": {
-        "prompt": "a plain white cotton duvet cover with a small dark red blood spot soaked into the fabric, irregular round blotch with soft edges, top-down close-up, warm bedroom lamp light at night"
+      "window": {
+        "prompt": "a sheet of clear bubble wrap insulation half peeled off a window glass and hanging down loosely, pieces of clear tape peeling at the edges, winter night outside, close-up"
       }
     },
     "scenes": [
       {
         "card": 1,
-        "label": "건조한 겨울밤",
+        "label": "첫 한파가 온 밤",
         "items": [
-          { "who": "me", "text": "엄마 이불에 피 묻었어ㅠ" },
-          { "who": "you", "text": "뜨거운 물 썼니?" }
+          { "who": "me", "text": "엄마 방에 외풍 심해ㅠ" },
+          { "who": "you", "text": "뽁뽁이 붙였니?" }
         ],
-        "dur": 4.6
+        "dur": 4.8
       },
       {
         "items": [
-          { "who": "me", "text": "사진", "image": "stain" },
-          { "who": "me", "text": "아니 아직ㅠ" }
+          { "who": "me", "text": "사진", "image": "window" },
+          { "who": "me", "text": "테이프 다 떨어져ㅠ" }
         ],
-        "dur": 3.6
+        "dur": 4.1
       },
       {
         "items": [
-          { "who": "you", "text": "찬물에 담가서 주물러.", "typing": true },
-          { "who": "you", "text": "남으면 주방세제 조금." }
+          { "who": "you", "text": "분무기로 유리에 물 뿌려.", "typing": true },
+          { "who": "you", "text": "바로 대고 손으로 쓸어." }
         ],
-        "dur": 5.7
+        "dur": 6.5
       },
       {
         "summary": true,
-        "label": "엄마의 피 얼룩 빼기",
+        "label": "엄마표 뽁뽁이 붙이기",
         "items": [
-          { "text": "뜨거운 물 말고 찬물" },
-          { "text": "바로 담가서 주물러 빼기" },
-          { "text": "남으면 주방세제 조금" }
+          { "text": "유리에 분무기로 물 뿌리기" },
+          { "text": "바로 대고 손으로 쓸기" }
         ],
-        "dur": 7.0
+        "dur": 5.9
       },
       {
         "items": [
-          { "text": "겨울마다 코피 나는 친구" },
-          { "text": "이건 꼭 알려 줘요", "big": true }
+          { "text": "외풍 심한 방 사는 애인한테" },
+          { "text": "이건 꼭", "big": true }
         ],
         "dur": 4.8
       }
     ]
   },
   "visualReview": {
-    "renderId": "f24a679e4748",
+    "renderId": "c13fa6c52359",
     "carousel": "통과",
     "reel": "통과",
-    "notes": "s0-hook·covers·photo-stain·timeline·reel-sheet·report 확인: 이불 핏자국 사진이 상황과 맞고 글자 깨짐·잘림 없음, 엄마 말투·요약·공유 줄 일치"
+    "notes": "s0-hook·covers·photo-window·timeline·reel-sheet·report.md 확인: 사진이 테이프로 들뜬 뽁뽁이를 바로 보여 주고 글자 깨짐·잘림 없음, 엄마 말투·요약·공유 줄 일치"
   }
 }

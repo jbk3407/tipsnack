@@ -1,0 +1,150 @@
+{
+  "version": 2,
+  "topic": "뽁뽁이 테이프 없이 붙이기",
+  "category": "계절 살림",
+  "format": "story",
+  "emotion": "편안함",
+  "situation": "첫 한파에 자취방 창문 외풍이 심해 엄마에게 카톡한 밤",
+  "summary": "뽁뽁이는 테이프 말고 유리에 분무기로 물을 뿌린 뒤 바로 대고 손으로 쓸어 붙이기",
+  "insight": {
+    "myth": "뽁뽁이는 테이프로 붙여야 한다",
+    "tip": "유리에 물만 뿌리고 대면 테이프 없이 붙는다",
+    "why": "물이 유리와 비닐 사이를 착 붙여 줘서"
+  },
+  "share": {
+    "to": "애인",
+    "line": "외풍 심한 방 사는 애인한테 이건 꼭"
+  },
+  "cover": {
+    "style": "dark",
+    "kicker": "겨울 꿀팁",
+    "title": "엄마 방에\n외풍이 심해ㅠ",
+    "emphasis": "외풍",
+    "sub": "엄마의 첫마디: 뽁뽁이 붙였니?"
+  },
+  "cards": [
+    {
+      "label": "그날",
+      "title": "창문에서 찬 바람",
+      "desc": "첫 한파가 온 밤,\n창가에 앉으면 서늘해",
+      "example": "“엄마 방에 외풍 심해ㅠ”",
+      "bridge": "엄마의 첫마디는"
+    },
+    {
+      "label": "엄마의 첫마디",
+      "title": "뽁뽁이 붙였니?",
+      "desc": "단열 뽁뽁이를\n창 유리에 붙여요.",
+      "example": "테이프로 붙이면\n금방 들뜨고 떨어져요",
+      "bridge": "테이프 대신"
+    },
+    {
+      "label": "1단계",
+      "title": "유리 먼저 닦기",
+      "desc": "먼지를 닦아 내고\n유리 크기에 맞게 잘라요.",
+      "example": "가장자리 1cm쯤\n작게 자르면 깔끔",
+      "bridge": "그다음 바로"
+    },
+    {
+      "label": "2단계",
+      "title": "분무기로 물 뿌리기",
+      "desc": "유리 전체에 물을\n촉촉하게 뿌려요.",
+      "example": "물이 비닐을\n유리에 착 붙여 줘요",
+      "bridge": "마르기 전에"
+    },
+    {
+      "label": "3단계",
+      "title": "대고 손으로 쓸기",
+      "desc": "바로 대고 가운데서\n바깥으로 쓸어 줘요.",
+      "example": "기포는 손바닥으로\n밀어내면 돼요",
+      "bridge": "이건 꼭 확인해요"
+    },
+    {
+      "label": "주의",
+      "title": "무리하지 않기",
+      "desc": "높은 창은 손 닿는 데까지,\n흔들리는 의자는 금지.",
+      "example": "창틀에 고인 물기는\n마른 걸레로 닦기",
+      "bridge": "마지막으로"
+    },
+    {
+      "label": "마무리",
+      "title": "떨어지면 물만 다시",
+      "desc": "들뜨면 떼어서\n물 뿌리고 다시 대요.",
+      "example": "“테이프 자국도 안 남아”"
+    }
+  ],
+  "outro": {
+    "title": "역시 엄마",
+    "sub": "엄마한테 물어볼\n다음 꿀팁은?"
+  },
+  "caption": "외풍 심한 방 사는 애인 있으면 보내 주세요 🪟\n\n“엄마 방에 외풍 심해ㅠ”\n“뽁뽁이 붙였니?”\n“테이프 다 떨어져ㅠ”\n“분무기로 유리에 물 뿌려.”\n\n① 유리 먼지 닦고 크기에 맞게 자르기\n② 분무기로 유리에 물 촉촉하게\n③ 바로 대고 가운데서 바깥으로 쓸기\n④ 들뜨면 떼서 물 뿌리고 다시\n\n높은 창은 손 닿는 데까지만, 흔들리는 의자는 쓰지 않기.\n창틀에 고인 물기는 마른 걸레로 닦아 주세요.\n\n엄마한테 물어본 꿀팁 @tip.snack\n\n#뽁뽁이 #단열 #겨울살림 #자취꿀팁",
+  "reel": {
+    "mode": "focus",
+    "chatName": "엄마",
+    "caption": "테이프로 붙인 뽁뽁이가 다 떨어졌는데, 엄마는 물만 뿌리래요.\n\n테이프 자국 없이 붙는 엄마 방법.\n\n엄마한테 물어본 꿀팁 @tip.snack\n#뽁뽁이 #겨울살림",
+    "cover": {
+      "title": "테이프 없이 붙이는\n엄마 뽁뽁이",
+      "emphasis": "뽁뽁이",
+      "chat": [
+        { "who": "me", "text": "엄마 방에 외풍 심해ㅠ" },
+        { "who": "you", "dots": true }
+      ]
+    },
+    "hook": {
+      "title": "뽁뽁이\n물만 뿌려 붙여",
+      "emphasis": "물만",
+      "photo": "window"
+    },
+    "photos": {
+      "window": {
+        "prompt": "a sheet of clear bubble wrap insulation half peeled off a window glass and hanging down loosely, pieces of clear tape peeling at the edges, winter night outside, close-up"
+      }
+    },
+    "scenes": [
+      {
+        "card": 1,
+        "label": "첫 한파가 온 밤",
+        "items": [
+          { "who": "me", "text": "엄마 방에 외풍 심해ㅠ" },
+          { "who": "you", "text": "뽁뽁이 붙였니?" }
+        ],
+        "dur": 4.8
+      },
+      {
+        "items": [
+          { "who": "me", "text": "사진", "image": "window" },
+          { "who": "me", "text": "테이프 다 떨어져ㅠ" }
+        ],
+        "dur": 4.1
+      },
+      {
+        "items": [
+          { "who": "you", "text": "분무기로 유리에 물 뿌려.", "typing": true },
+          { "who": "you", "text": "바로 대고 손으로 쓸어." }
+        ],
+        "dur": 6.5
+      },
+      {
+        "summary": true,
+        "label": "엄마표 뽁뽁이 붙이기",
+        "items": [
+          { "text": "유리에 분무기로 물 뿌리기" },
+          { "text": "바로 대고 손으로 쓸기" }
+        ],
+        "dur": 5.9
+      },
+      {
+        "items": [
+          { "text": "외풍 심한 방 사는 애인한테" },
+          { "text": "이건 꼭", "big": true }
+        ],
+        "dur": 4.8
+      }
+    ]
+  },
+  "visualReview": {
+    "renderId": "c13fa6c52359",
+    "carousel": "통과",
+    "reel": "통과",
+    "notes": "s0-hook·covers·photo-window·timeline·reel-sheet·report.md 확인: 사진이 테이프로 들뜬 뽁뽁이를 바로 보여 주고 글자 깨짐·잘림 없음, 엄마 말투·요약·공유 줄 일치"
+  }
+}
