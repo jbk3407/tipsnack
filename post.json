@@ -1,150 +1,139 @@
 {
   "version": 2,
-  "topic": "안 타는 군만두 굽기",
-  "category": "요리",
-  "format": "practical",
-  "emotion": "장난·웃음",
-  "situation": "냉동 만두를 구웠더니 겉은 타고 속은 얼어 엄마에게 카톡한 저녁",
-  "summary": "군만두는 센불에 계속 굽지 말고 바닥만 굽고 불 줄여 물 3스푼, 뚜껑 덮어 익히기",
+  "visualReview": { "renderId": "8371c0699bc6", "carousel": "통과", "reel": "통과", "notes": "s0-hook·covers·timeline·reel-sheet·report.md 확인: 글자 깨짐·잘림 없음, 요약이 대화와 일치, 엄마 말투·안전(끓는 물·세제 혼합 금지) 준수. 사진은 생성 필터 차단으로 제외" },
+  "topic": "막힌 변기 넘치지 않게 뚫기",
+  "category": "생활 수리",
+  "format": "story",
+  "emotion": "안심·위로",
+  "situation": "자취방 변기가 막혀 물이 차오르자 급하게 엄마에게 카톡한 밤",
+  "summary": "막힌 변기는 물 또 내리지 말고 주방세제 반 컵 붓고 10분 뒤 뚫어뻥",
   "insight": {
-    "myth": "기름 넉넉히 두르고 센불에 계속 굽는다",
-    "tip": "바닥만 굽고 물 3스푼 부어 뚜껑 덮기",
-    "why": "증기로 속을 익혀야 겉이 안 탄다"
+    "myth": "막히면 물을 한 번 더 내리면 뚫린다",
+    "tip": "물 내리지 말고 주방세제 붓고 10분 기다린다",
+    "why": "또 내리면 넘치고, 세제가 막힌 걸 미끄럽게 한다"
   },
   "share": {
-    "to": "친구",
-    "line": "만두 맨날 태우는 친구 이거면 안 태워요"
+    "to": "같이 사는 사람",
+    "line": "변기 막히면 당황하는 룸메 이거 미리 보내 둬요"
   },
   "cover": {
     "style": "bubble",
-    "kicker": "엄마 레시피",
-    "title": "엄마 만두가\n겉만 타ㅠ",
-    "emphasis": "만두",
-    "sub": "엄마의 첫마디: 물 안 넣었니?"
+    "kicker": "생활 꿀팁",
+    "title": "엄마 변기가\n막혔어ㅠ",
+    "emphasis": "변기",
+    "sub": "엄마의 첫마디: 물 또 내리지 마"
   },
   "cards": [
     {
       "label": "그날",
-      "title": "겉은 까맣게",
-      "desc": "냉동 만두를 구웠더니\n겉은 타고 속은 꽁꽁",
-      "example": "“엄마 만두가 겉만 타ㅠ”",
+      "title": "물이 차오른다",
+      "desc": "물을 내렸는데\n안 내려가고 차오르는 밤",
+      "example": "“엄마 변기가 막혔어ㅠ”",
       "bridge": "엄마의 첫마디는"
     },
     {
-      "label": "흔한 실수",
-      "title": "센불에 계속?",
-      "desc": "센불로만 구우면\n속 익기 전에 겉이 타요.",
-      "example": "기름 더 붓는다고 안 돼요",
-      "bridge": "엄마는 이렇게"
+      "label": "절대 금지",
+      "title": "물 또 내리지 마",
+      "desc": "한 번 더 내리면\n그대로 넘칠 수 있어요.",
+      "example": "물이 내려갈 때까지\n일단 기다리기",
+      "bridge": "그다음엔"
     },
     {
       "label": "1단계",
-      "title": "바닥만 노릇하게",
-      "desc": "기름 살짝 두르고\n바닥 면만 구워요.",
-      "example": "자꾸 굴리지 않기",
-      "bridge": "노릇해지면"
+      "title": "주방세제 반 컵",
+      "desc": "변기 물에 주방세제를\n반 컵쯤 부어요.",
+      "example": "세제가 막힌 걸\n미끄럽게 해 줘요",
+      "bridge": "붓고 나서"
     },
     {
       "label": "2단계",
-      "title": "불 줄이고 물 3스푼",
-      "desc": "불을 약하게 줄이고\n물을 3스푼 부어요.",
-      "example": "기름이 튈 수 있으니\n조금씩 붓기",
-      "bridge": "바로 이어서"
+      "title": "10분 기다리기",
+      "desc": "세제가 내려가도록\n10분쯤 그대로 둬요.",
+      "example": "끓는 물은 붓지 않기\n변기에 금이 갈 수 있어요",
+      "bridge": "그래도 안 내려가면"
     },
     {
       "label": "3단계",
-      "title": "뚜껑 덮고 기다리기",
-      "desc": "증기로 속까지 익혀요.\n물이 졸면 뚜껑 열기",
-      "example": "시간은 제품 표시대로",
-      "bridge": "이건 꼭 확인해요"
+      "title": "뚫어뻥은 천천히",
+      "desc": "구멍을 꼭 덮고\n천천히 눌렀다 세게 당겨요.",
+      "example": "물이 컵에 잠길 만큼\n있어야 잘 돼요",
+      "bridge": "이건 꼭 지켜요"
     },
     {
       "label": "주의",
-      "title": "속까지 뜨겁게",
-      "desc": "가운데를 잘라 보고\n속이 뜨거운지 확인해요.",
-      "example": "덜 익었으면 물 조금 더",
+      "title": "세제 섞지 않기",
+      "desc": "락스·뚫는 약을\n같이 붓지 않아요.",
+      "example": "그래도 안 되면\n관리실·전문 업체에",
       "bridge": "마지막으로"
     },
     {
       "label": "마무리",
-      "title": "뚜껑 열고 마무리",
-      "desc": "물기를 날리면\n바닥이 다시 바삭해요.",
-      "example": "그래야 겉바속촉"
+      "title": "휴지는 나눠서",
+      "desc": "휴지를 많이 쓸 땐\n두세 번 나눠 내리기.",
+      "example": "물티슈는 변기에\n넣지 않아요"
     }
   ],
   "outro": {
     "title": "역시 엄마",
     "sub": "엄마한테 물어볼\n다음 꿀팁은?"
   },
-  "caption": "만두만 구우면 태우는 친구 있으면 보내 주세요 🥟\n\n“엄마 만두가 겉만 타ㅠ”\n“물 안 넣었니?”\n\n① 기름 살짝, 바닥 면만 노릇하게\n② 불 약하게 줄이고 물 3스푼\n③ 뚜껑 덮어 증기로 익히고 물이 졸면 뚜껑 열기\n\n물 부을 때 기름이 튈 수 있으니 불 줄이고 조금씩.\n익히는 시간은 제품 표시대로, 속이 뜨거운지 꼭 확인.\n\n엄마한테 물어본 꿀팁 @tip.snack\n\n#군만두 #자취요리 #살림꿀팁 #엄마꿀팁",
+  "caption": "변기 막히면 일단 물부터 또 내리는 룸메 있으면 보내 주세요 🚽\n\n“엄마 변기가 막혔어ㅠ”\n“물 또 내리지 마.”\n\n① 물 더 내리지 말고 차오른 물이 빠질 때까지 기다리기\n② 주방세제 반 컵 붓고 10분 두기\n③ 그래도 안 되면 뚫어뻥으로 구멍 덮고 천천히 눌렀다 세게 당기기\n\n끓는 물은 붓지 않기, 락스·뚫는 약과 섞지 않기.\n그래도 안 되면 관리실이나 전문 업체에 맡겨요.\n\n엄마한테 물어본 꿀팁 @tip.snack\n\n#변기막힘 #자취꿀팁 #살림꿀팁 #엄마꿀팁",
   "reel": {
     "mode": "focus",
     "chatName": "엄마",
-    "caption": "만두만 구우면 겉은 까맣고 속은 꽁꽁인 친구 있죠 🥟\n\n엄마는 센불에 계속 안 굽는대요. 물 3스푼이 비결.\n\n엄마한테 물어본 꿀팁 @tip.snack\n#군만두 #자취요리 #살림꿀팁",
+    "caption": "한 번 더 내리려던 손을 엄마가 멈춰 줬어요.\n\n막힌 변기, 물 말고 주방세제부터. 끓는 물은 붓지 마세요.\n\n엄마한테 물어본 꿀팁 @tip.snack\n#변기막힘 #자취꿀팁 #생활꿀팁",
     "cover": {
-      "title": "겉바속촉\n엄마표 군만두",
-      "emphasis": "군만두",
+      "title": "막힌 변기\n엄마는 이렇게 뚫어",
+      "emphasis": "막힌 변기",
       "chat": [
-        { "who": "me", "text": "엄마 만두가 겉만 타ㅠ" },
+        { "who": "me", "text": "엄마 변기가 막혔어ㅠ" },
         { "who": "you", "dots": true }
       ]
     },
     "hook": {
-      "title": "만두 겉만 탄다면\n물 3스푼 넣어요",
-      "emphasis": "물 3스푼",
-      "photo": "burnt"
-    },
-    "photos": {
-      "burnt": {
-        "prompt": "frozen pan-fried dumplings in a black frying pan on a stove, bottoms burnt dark brown and black while the tops are still pale white and frosty, close-up"
-      }
+      "title": "변기 막히면\n물 또 내리지 마",
+      "emphasis": "내리지 마"
     },
     "scenes": [
       {
         "card": 1,
-        "label": "자취방 저녁",
+        "label": "자취방의 밤",
         "items": [
-          { "who": "me", "text": "엄마 만두가 겉만 타ㅠ" },
-          { "who": "you", "text": "물 안 넣었니?" }
+          { "who": "me", "text": "엄마 변기가 막혔어ㅠ" },
+          { "who": "you", "text": "물 또 내리지 마." }
         ],
         "dur": 5.0
       },
       {
         "items": [
-          { "who": "me", "text": "사진", "image": "burnt" },
-          { "who": "me", "text": "속은 아직 얼었어ㅠ" }
-        ],
-        "dur": 4.3
-      },
-      {
-        "items": [
-          { "who": "you", "text": "바닥 노릇하면 불 줄여.", "typing": true },
-          { "who": "you", "text": "물 3스푼 붓고 뚜껑." }
-        ],
-        "dur": 6.4
-      },
-      {
-        "summary": true,
-        "label": "엄마표 군만두",
-        "items": [
-          { "text": "바닥 굽고 불 줄이기" },
-          { "text": "물 3스푼 붓고 뚜껑" }
+          { "who": "me", "text": "물이 차오르고 있어ㅠ" },
+          { "who": "me", "text": "한 번 더 내릴 뻔ㅠ" }
         ],
         "dur": 5.4
       },
       {
         "items": [
-          { "text": "만두 맨날 태우는 친구" },
-          { "text": "이거면 안 태워요", "big": true }
+          { "who": "you", "text": "주방세제 반 컵 부어.", "typing": true },
+          { "who": "you", "text": "10분 있다 뚫어뻥 해." }
+        ],
+        "dur": 6.5
+      },
+      {
+        "summary": true,
+        "label": "엄마표 변기 뚫기",
+        "items": [
+          { "text": "물 또 내리지 않기" },
+          { "text": "세제 10분 뒤 뚫어뻥" }
+        ],
+        "dur": 5.3
+      },
+      {
+        "items": [
+          { "text": "변기 막히면 당황하는 룸메" },
+          { "text": "이거 미리 보내 둬요", "big": true }
         ],
         "dur": 5.4
       }
     ]
-  },
-  "visualReview": {
-    "renderId": "f7f362fe0414",
-    "carousel": "통과",
-    "reel": "통과",
-    "notes": "s0-hook·covers·photo-burnt·timeline·reel-sheet 확인: 탄 만두 사진이 상황과 맞고 글자 깨짐·잘림 없음, 요약이 대화와 일치"
   }
 }
